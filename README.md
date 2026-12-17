@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nodebox Desktop IDE
+# Nodebox IDE
 
 ### Lightweight, Native Desktop Code Studio for Node.js, TypeScript, Express, NestJS & Next.js
 
